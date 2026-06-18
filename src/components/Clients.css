@@ -1,0 +1,88 @@
+.clients-section {
+  padding: 80px 10%;
+  text-align: center;
+  background: #f8fafc;
+}
+
+.clients-section h2::after {
+  content: "";
+  display: block;
+  width: 80px;
+  height: 8px;
+  background: #2563eb;
+  margin: 12px auto 0;
+  border-radius: 10px;
+}
+.clients-section p {
+  margin-bottom: 50px;
+  color: #64748b;
+}
+
+.slider {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+}
+
+.slide-track {
+  display: flex;
+  width: calc(250px * 10);
+  animation: scroll 25s linear infinite;
+}
+
+.slide {
+  width: 250px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.slide img {
+  width: 180px;
+  height: auto;
+
+  transition: all 0.4s ease;
+}
+
+.slide img:hover {
+  transform: scale(1.15);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(calc(-250px * 5));
+  }
+}
+
+.slider::before,
+.slider::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  width: 100px;
+  height: 100%;
+  z-index: 2;
+}
+
+.slider::before {
+  left: 0;
+  background: linear-gradient(
+    to right,
+    #f8fafc,
+    transparent
+  );
+}
+
+.slider::after {
+  right: 0;
+  background: linear-gradient(
+    to left,
+    #f8fafc,
+    transparent
+  );
+}

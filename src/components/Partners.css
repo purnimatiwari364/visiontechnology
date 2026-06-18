@@ -1,0 +1,42 @@
+.partners-section {
+  padding: 80px 10%;
+  background: #f8fafc;
+  text-align: center;
+}
+
+.partners-section h2 {
+  font-size: 42px;
+  margin-bottom: 15px;
+  color: #0f172a;
+}
+
+.partners-section p {
+  color: #64748b;
+  margin-bottom: 50px;
+}
+
+.partners-grid {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.partner-card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  width: 220px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.partner-card:hover {
+  transform: translateY(-8px);
+}
+
+.partner-card img {
+  width: 100%;
+  height: 80px;
+  object-fit: contain;
+}
